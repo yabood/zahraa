@@ -27,13 +27,11 @@
 
 // --- Helper Functions ---
 
-#let header(name, contact-line-1, contact-line-2) = {
+#let header(name, contact-line) = {
   align(center)[
     #text(size: 20pt, weight: "bold")[#name]
     #v(4pt)
-    #text(size: 11pt)[#contact-line-1]
-    #v(-4pt)
-    #text(size: 11pt)[#contact-line-2]
+    #text(size: 11pt)[#contact-line]
   ]
   v(6pt)
 }
@@ -63,18 +61,17 @@
 
 #header(
   "Zahraa Tawfeeq",
-  "Charlottesville, VA | 571-328-9532 | zahraa.tawfeeq@gmail.com",
-  "linkedin.com/in/zahraa-tawfeeq-89548447",
+  "Charlottesville, VA | 571-328-9532 | zahraa.tawfeeq@gmail.com | linkedin.com/in/ztawfeeq",
 )
 
 #section-heading("Summary")
 
-Strategic, business-focused partner with deep knowledge of immigration law and policy across multiple international jurisdictions. Experienced immigration professional at leading law firms with expertise in business immigration and global mobility, with a particular focus on permanent residency processes. Skilled in managing end-to-end immigration programs, optimizing workflows, and enabling an enhanced employee service experience by leveraging technology while mentoring teams with care and a values-driven approach that builds strong client relationships because of that leadership philosophy.
+Immigration and global mobility specialist with 10+ years of experience managing work authorization, permanent residency, and international relocation programs across the U.S., UK, Canada, Germany, Australia, and Singapore. Partners with hiring managers, HR, and leadership to develop immigration strategies, coordinate multi-jurisdictional cases with local counsel, and ensure compliance through audits and documentation. Oversees a \$2–3MM immigration portfolio while driving operational improvements through workflow redesign and technology integration.
 
 #section-heading("Professional Experience")
 
 #job-heading("Immigration Case Supervisor", "Quarles & Brady LLP", "Aug 2021 - Present")[
-- Managed global immigration matters across 10+ jurisdictions, including the UK, Canada, Germany, and Australia, coordinating with local counsel on visa strategies for short- and long-term placements, ensuring related legal issues are flagged and considered.
+- Managed global immigration matters across 10+ jurisdictions, including the UK, Canada, Germany, Australia, and Singapore, coordinating with local counsel on visa strategies for short- and long-term placements, ensuring related legal issues are flagged and considered.
 - Led the permanent residency program from initiation to filing for the firm's top clients, managing a \$2-3MM portfolio and overseeing all aspects of case strategy and execution.
 - Mentored internal teams and partnered with legal operations and IT to improve case tracking, reporting, and billing systems.
 - Served as the lead point of contact for client programs, building strong relationships and providing strategic case-level guidance.
