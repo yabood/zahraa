@@ -117,7 +117,7 @@ Immigration and global mobility specialist with 10+ years of experience managing
 *Bachelor of Science, Water Resources Engineering* \
 University of Baghdad, Iraq
 
-#section-heading("Tools")
+#section-heading("Skills")
 
 LawLogix, INSZoom, Cerenade, Aderant, Smartsheet, Citrix ShareFile, Microsoft Office, Microsoft Windows, and macOS
 
